@@ -1,0 +1,14 @@
+{
+  "name": "jatribd-backend",
+  "version": "1.0.0",
+  "description": "JatriBD — Bus Ticket Booking System for Bangladesh (zero-dependency Node.js backend)",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "author": "Md Rabbi Rayhan",
+  "license": "MIT"
+}
