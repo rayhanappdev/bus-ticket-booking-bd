@@ -1,0 +1,9 @@
+{
+  "name": "jatribd-frontend",
+  "version": "1.0.0",
+  "description": "JatriBD vanilla JS SPA frontend (ES modules, no build step)",
+  "type": "module",
+  "private": true,
+  "author": "Md Rabbi Rayhan",
+  "license": "MIT"
+}
