@@ -1,0 +1,14 @@
+{
+  "name": "bus-ticket-booking-bd",
+  "version": "1.0.0",
+  "description": "JatriBD — Bus Ticket Booking System for Bangladesh. Search trips, pick seats, book with PNR, manage everything from an admin console. Zero-dependency Node.js + vanilla JS SPA.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test backend/tests/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "author": "Md Rabbi Rayhan",
+  "license": "MIT",
+  "keywords": ["bus-ticket", "bangladesh", "booking", "nodejs", "jatribd"]
+}
